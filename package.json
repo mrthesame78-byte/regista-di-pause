@@ -1,0 +1,19 @@
+{
+  "name": "regista-di-pause",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Regista di pause — una pausa guidata, diretta per te.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.2.6",
+    "@fontsource/outfit": "^5.2.6"
+  }
+}
